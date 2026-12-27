@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f.svg)](https://make.fun/c/u-bryanphan-smoke-detector-restaurant-review-39152b5f)
+[![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/Kikuk00/makefun-u-bryanphan-smoke-detector-restaurant-review-39152b5f/rank.svg)](https://make.fun/c/u-bryanphan-smoke-detector-restaurant-review-39152b5f)
+[![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/Kikuk00/makefun-u-bryanphan-smoke-detector-restaurant-review-39152b5f/reward.svg)](https://make.fun/c/u-bryanphan-smoke-detector-restaurant-review-39152b5f)
